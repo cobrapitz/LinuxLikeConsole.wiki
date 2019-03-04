@@ -1,5 +1,7 @@
 ## List of all default built-in commands
 
+
+***
 [/man](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#add)
 
 [/help](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#help)
@@ -30,24 +32,36 @@
 
 [/setDefaultTextColor](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setDefaultTextColor)
 
+***
 
 
 
 
-
-
+***
 * #### /man
+***
 * #### /help
+***
 * #### /helpAll
+***
 * #### /exit
+***
 * #### /clear
+***
 * #### /++
+***
 * #### /--
+***
 * #### /setCommandSign
+***
 * #### /toggleShowEditLine
+***
 * #### /setUserMessageSign
+***
 * #### /toggleNewLineAfterCommand
+***
 * #### /toggleWindowDrag
 * #### /setTheme
 * #### /setDock
 * #### /setDefaultTextColor
+
