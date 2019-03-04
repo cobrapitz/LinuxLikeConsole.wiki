@@ -32,6 +32,7 @@
 
 [/setDefaultTextColor](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setDefaultTextColor)
 
+[/alias](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#alias)
 ***
 
 
@@ -67,5 +68,7 @@
 * #### /setDock
 ***
 * #### /setDefaultTextColor
+***
+* #### /alias
 ***
 
