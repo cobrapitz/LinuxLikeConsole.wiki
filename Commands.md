@@ -61,7 +61,11 @@
 * #### /toggleNewLineAfterCommand
 ***
 * #### /toggleWindowDrag
+***
 * #### /setTheme
+***
 * #### /setDock
+***
 * #### /setDefaultTextColor
+***
 
