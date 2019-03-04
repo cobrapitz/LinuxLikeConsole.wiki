@@ -23,7 +23,7 @@ func my_print(input : Array):
     print("This is my first message: %s" % input[0]) 
 ```
 
-### 2.How To Add Custom Theme
+### 2. How To Add Custom Theme
 ```gdscript
 #func add_theme(themeName : String, \
 # titleBarColor, backgroundColor, lineEditColor, textColor, buttonColor, \
@@ -31,5 +31,3 @@ func my_print(input : Array):
 testConsole.add_theme("test", Color.black, Color.azure, Color.white, Color.pink, Color.purple, true)
 testConsole.update_theme("test")
 ```
-
-3. Example
