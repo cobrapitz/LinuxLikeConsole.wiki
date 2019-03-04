@@ -24,6 +24,8 @@ func my_print(input : Array):
     print("This is my first message: %s" % input[0]) 
 ```
 
+***
+
 ### 2. How To Add Custom Theme
 ```gdscript
 #func add_theme(themeName : String, \
