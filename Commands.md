@@ -12,7 +12,7 @@
 
 [clear](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#clear)
 
-[++](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#++)
+[++](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#-h-w)
 
 [--](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#--)
 
@@ -58,7 +58,7 @@ Clears the console.
 Doubles the size of the window.
 possible arguments: 'w' (width) or 'h' (height) or both or none (default 'w')
 ***
-* #### --
+* #### -- [h] [w]
 Halves the size of the window.
 possible arguments: 'w' (width) or 'h' (height) or both or none (default 'w')
 ***
