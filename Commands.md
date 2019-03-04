@@ -39,36 +39,64 @@
 
 
 ***
-* #### man
+* #### man [command]
+Shows description for the [command] and prints how many arguments are needed.
 ***
 * #### help
+Shows all user defined commands.
 ***
 * #### helpAll
+Shows all commands.
 ***
 * #### exit
+Closes the console.
 ***
 * #### clear
+Clears the console.
 ***
-* #### ++
+* #### ++ [h] [w]
+Doubles the size of the window.
+possible arguments: 'w' (width) or 'h' (height) or both or none (default 'w')
 ***
 * #### --
+Halves the size of the window.
+possible arguments: 'w' (width) or 'h' (height) or both or none (default 'w')
 ***
 * #### setCommandSign
+Sets new command sign. (default: '/')
 ***
 * #### toggleShowEditLine
+Do(n't) display lineEdit background. (user input line)
 ***
 * #### setUserMessageSign
+(...)
 ***
 * #### toggleNewLineAfterCommand
 ***
 * #### toggleWindowDrag
+Whether the console is draggable with mouse or not.
 ***
 * #### setTheme
+Sets the theme by name.
 ***
 * #### setDock
+Sets how the console is 'docked'.
+(default: left, right, top, bottom, full_screen, custom)
 ***
 * #### setDefaultTextColor
 ***
 * #### alias
+Sets different name for existing commands.
+example: 
+```
+/alias helpTheMan man help
+```
+Copies 'man' and adds command 'helpTheMan' with default argument help.
+
+Which can be called by
+```
+/helpTheMan 
+```
+Prints the description for 'help' (/man help)
 ***
 
