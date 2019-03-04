@@ -1,39 +1,53 @@
 ## List of all default built-in commands
 
-/man
+[/man](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#add)
 
-/help
+[/help](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#help)
 
-/helpAll
+[/helpAll](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#helpAll)
 
-/exit
+[/exit](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#exit)
 
-/clear
+[/clear](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#clear)
 
-/++
+[/++](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#++)
 
-/--
+[/--](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#--)
 
-/setCommandSign
+[/setCommandSign](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setCommandSign)
 
-/toggleShowEditLine
+[/toggleShowEditLine](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#toggleShowEditLine)
 
-/setUserMessageSign
+[/setUserMessageSign](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setUserMessageSign)
 
-/toggleNewLineAfterCommand
+[/toggleNewLineAfterCommand](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#toggleNewLineAfterCommand)
 
-/toggleWindowDrag
+[/toggleWindowDrag](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#toggleWindowDrag)
 
-/setTheme
+[/setTheme](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setTheme)
 
-/setDock
+[/setDock](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setDock)
 
-/setDefaultTextColor
-
-
+[/setDefaultTextColor](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setDefaultTextColor)
 
 
 
 
 
-* #### /add
+
+
+* #### /man
+* #### /help
+* #### /helpAll
+* #### /exit
+* #### /clear
+* #### /++
+* #### /--
+* #### /setCommandSign
+* #### /toggleShowEditLine
+* #### /setUserMessageSign
+* #### /toggleNewLineAfterCommand
+* #### /toggleWindowDrag
+* #### /setTheme
+* #### /setDock
+* #### /setDefaultTextColor
