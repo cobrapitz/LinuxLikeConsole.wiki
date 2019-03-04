@@ -2,7 +2,7 @@
 
 
 ***
-[man](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#add)
+[man](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#man-command)
 
 [help](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#help)
 
