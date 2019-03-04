@@ -2,73 +2,73 @@
 
 
 ***
-[/man](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#add)
+[man](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#add)
 
-[/help](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#help)
+[help](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#help)
 
-[/helpAll](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#helpAll)
+[helpAll](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#helpAll)
 
-[/exit](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#exit)
+[exit](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#exit)
 
-[/clear](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#clear)
+[clear](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#clear)
 
-[/++](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#++)
+[++](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#++)
 
-[/--](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#--)
+[--](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#--)
 
-[/setCommandSign](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setCommandSign)
+[setCommandSign](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setCommandSign)
 
-[/toggleShowEditLine](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#toggleShowEditLine)
+[toggleShowEditLine](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#toggleShowEditLine)
 
-[/setUserMessageSign](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setUserMessageSign)
+[setUserMessageSign](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setUserMessageSign)
 
-[/toggleNewLineAfterCommand](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#toggleNewLineAfterCommand)
+[toggleNewLineAfterCommand](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#toggleNewLineAfterCommand)
 
-[/toggleWindowDrag](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#toggleWindowDrag)
+[toggleWindowDrag](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#toggleWindowDrag)
 
-[/setTheme](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setTheme)
+[setTheme](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setTheme)
 
-[/setDock](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setDock)
+[setDock](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setDock)
 
-[/setDefaultTextColor](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setDefaultTextColor)
+[setDefaultTextColor](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setDefaultTextColor)
 
-[/alias](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#alias)
+[alias](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#alias)
 ***
 
 
 
 
 ***
-* #### /man
+* #### man
 ***
-* #### /help
+* #### help
 ***
-* #### /helpAll
+* #### helpAll
 ***
-* #### /exit
+* #### exit
 ***
-* #### /clear
+* #### clear
 ***
-* #### /++
+* #### ++
 ***
-* #### /--
+* #### --
 ***
-* #### /setCommandSign
+* #### setCommandSign
 ***
-* #### /toggleShowEditLine
+* #### toggleShowEditLine
 ***
-* #### /setUserMessageSign
+* #### setUserMessageSign
 ***
-* #### /toggleNewLineAfterCommand
+* #### toggleNewLineAfterCommand
 ***
-* #### /toggleWindowDrag
+* #### toggleWindowDrag
 ***
-* #### /setTheme
+* #### setTheme
 ***
-* #### /setDock
+* #### setDock
 ***
-* #### /setDefaultTextColor
+* #### setDefaultTextColor
 ***
-* #### /alias
+* #### alias
 ***
 
