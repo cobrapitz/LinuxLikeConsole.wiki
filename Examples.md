@@ -1,5 +1,6 @@
+### [1. How To Add Custom Command](https://github.com/cobrapitz/LinuxLikeConsole/wiki/_new#how-to-add-custom-commands) 
+### [1. How To Add Custom Theme](https://github.com/cobrapitz/LinuxLikeConsole/wiki/_new#how-to-add-custom-commands) 
 ### [1. How To Add Custom Commands](https://github.com/cobrapitz/LinuxLikeConsole/wiki/_new#how-to-add-custom-commands) 
-
 
 1. ### How To Add Custom Commands
 
