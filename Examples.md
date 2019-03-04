@@ -1,8 +1,8 @@
 ### [1. How To Add Custom Command](https://github.com/cobrapitz/LinuxLikeConsole/wiki/_new#how-to-add-custom-commands) 
-### [1. How To Add Custom Theme](https://github.com/cobrapitz/LinuxLikeConsole/wiki/_new#how-to-add-custom-commands) 
-### [1. How To Add Custom Commands](https://github.com/cobrapitz/LinuxLikeConsole/wiki/_new#how-to-add-custom-commands) 
+### [2. How To Add Custom Theme](https://github.com/cobrapitz/LinuxLikeConsole/wiki/_new#how-to-add-custom-commands) 
 
-1. ### How To Add Custom Commands
+
+### 1. How To Add Custom Command
 
 ```gdscript
 #short version
@@ -21,10 +21,15 @@ func _ready():
     
 func my_print(input : Array):
     print("This is my first message: %s" % input[0]) 
-	
-
-
 ```
-2. Example
+
+### 2.How To Add Custom Theme
+```gdscript
+#func add_theme(themeName : String, \
+# titleBarColor, backgroundColor, lineEditColor, textColor, buttonColor, \
+# roundedTitleBar : bool):
+testConsole.add_theme("test", Color.black, Color.azure, Color.white, Color.pink, Color.purple, true)
+testConsole.update_theme("test")
+```
 
 3. Example
