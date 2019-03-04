@@ -1,0 +1,29 @@
+### [1. How To Add Custom Commands](https://github.com/cobrapitz/LinuxLikeConsole/wiki/_new#how-to-add-custom-commands) 
+
+
+1. ### How To Add Custom Commands
+
+```gdscript
+#short version
+
+const CommandRef = preload("res://console/command_ref.gd")
+const Console = preload("res://console/console.tscn")
+
+onready var testConsole = $console
+
+
+func _ready():
+    var printRef = CommandRef.new(self, "my_print", CommandRef.COMMAND_REF_TYPE.FUNC, 1)
+    var printCommand = Command.new('test_print', printRef, [], 'Custom print.')
+    testConsole.add_command(printCommand)
+
+    
+func my_print(input : Array):
+    print("This is my first message: %s" % input[0]) 
+	
+
+
+```
+2. Example
+
+3. Example
