@@ -14,7 +14,7 @@
 
 [++](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#-h-w)
 
-[--](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#--)
+[--](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#---h-w)
 
 [setCommandSign](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setCommandSign)
 
