@@ -1,1 +1,1 @@
-Welcome to the LinuxLikeConsole wiki!
+[List of all Commands](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands)
