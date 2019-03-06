@@ -16,7 +16,7 @@ onready var testConsole = $console
 
 func _ready():
     var printRef = CommandRef.new(self, "my_print", CommandRef.COMMAND_REF_TYPE.FUNC, 1)
-    var printCommand = Command.new('test_print', printRef, [], 'Custom print.')
+    var printCommand = Command.new('test_print', printRef, [], 'Custom print.', ConsoleRights.CallRights.USER)
     testConsole.add_command(printCommand)
 
     
@@ -28,9 +28,14 @@ func my_print(input : Array):
 
 ### 2. How To Add Custom Theme
 ```gdscript
-#func add_theme(themeName : String, \
-# titleBarColor, backgroundColor, lineEditColor, textColor, buttonColor, \
-# roundedTitleBar : bool):
+#func add_theme( ... )
+# @param 1: themeName 
+# @param 2: titleBarColor
+# @param 3: backgroundColor 
+# @param 4: lineEditColor
+# @param 5: textColor 
+# @param 6: buttonColor
+# @param 7: roundedTitleBar (edged or round)
 testConsole.add_theme("test", Color.black, Color.azure, Color.white, Color.pink, Color.purple, true)
 testConsole.update_theme("test")
 ```
