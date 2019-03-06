@@ -1,6 +1,6 @@
 ### [1. How To Add Custom Command](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Examples#1-how-to-add-custom-command-1) 
 ### [2. How To Add Custom Theme](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Examples#2-how-to-add-custom-theme) 
-
+### [3. How To Write To The Console](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Examples/_edit#3-how-to-write-to-the-console) 
 ***
 
 ### 1. How To Add Custom Command
@@ -11,13 +11,13 @@
 const CommandRef = preload("res://console/command_ref.gd")
 const Console = preload("res://console/console.tscn")
 
-onready var testConsole = $console
+onready var console = $console
 
 
 func _ready():
     var printRef = CommandRef.new(self, "my_print", CommandRef.COMMAND_REF_TYPE.FUNC, 1)
     var printCommand = Command.new('test_print', printRef, [], 'Custom print.', ConsoleRights.CallRights.USER)
-    testConsole.add_command(printCommand)
+    console.add_command(printCommand)
 
     
 func my_print(input : Array):
@@ -28,14 +28,24 @@ func my_print(input : Array):
 
 ### 2. How To Add Custom Theme
 ```gdscript
-#func add_theme( ... )
-# @param 1: themeName 
-# @param 2: titleBarColor
-# @param 3: backgroundColor 
-# @param 4: lineEditColor
-# @param 5: textColor 
-# @param 6: buttonColor
-# @param 7: roundedTitleBar (edged or round)
-testConsole.add_theme("test", Color.black, Color.azure, Color.white, Color.pink, Color.purple, true)
-testConsole.update_theme("test")
+console.add_theme("test", Color.black, Color.azure, Color.white, Color.pink, Color.purple, true)
+console.update_theme("test")
+```
+
+***
+
+### 3. How To Write To The Console
+```gdscript
+console.append_message("test")
+console.new_line()
+
+# equal
+console.send_message("test")
+
+# equal
+console.write_line("test")
+
+# equal
+console.write("test")
+console.new_line()
 ```
