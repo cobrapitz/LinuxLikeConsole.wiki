@@ -3,6 +3,7 @@
 ## [v1.1 (newest)](https://github.com/cobrapitz/LinuxLikeConsole/tree/v1.0)
 ***
 * Titlebar can be toggled
+    * changed some dockings to not show the titlebar
 * Additional commands
     * toggleTitlebar
     * setConsoleSize [w] [h]
