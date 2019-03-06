@@ -4,6 +4,7 @@
 ***
 * Titlebar can be toggled
     * changed some dockings to not show the titlebar
+* Added new 'slide_in_console_2', that slides in from top
 * Additional commands
     * toggleTitlebar
     * setConsoleSize [w] [h]
