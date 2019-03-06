@@ -34,9 +34,9 @@
 
 [alias](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#alias)
 
-[toggleTitlebar](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#toggleTitlebar)
+[toggleTitlebar (v1.1)](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#toggleTitlebar)
 
-[setConsoleSize](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setConsoleSize)
+[setConsoleSize (v1.1)](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setConsoleSize)
 ***
 
 
