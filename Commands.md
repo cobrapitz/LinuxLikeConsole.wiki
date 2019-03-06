@@ -33,6 +33,10 @@
 [setDefaultTextColor](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setDefaultTextColor)
 
 [alias](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#alias)
+
+[toggleTitlebar](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#toggleTitlebar)
+
+[setConsoleSize](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setConsoleSize)
 ***
 
 
@@ -99,4 +103,9 @@ Which can be called by
 ```
 Prints the description for 'help' (/man help)
 ***
-
+* #### toggleTitlebar
+Toggles the titlebar.
+***
+* #### setConsoleSize [h] [w]
+Sets the console size.
+***
