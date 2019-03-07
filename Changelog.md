@@ -1,6 +1,10 @@
 # Changelog
 
-## [v1.1 (newest)](https://github.com/cobrapitz/LinuxLikeConsole/tree/v1.1)
+## [v1.1.1 (newest)](https://github.com/cobrapitz/LinuxLikeConsole/tree/v1.1.1)
+***
+* fixed titlebar not showing
+
+## [v1.1](https://github.com/cobrapitz/LinuxLikeConsole/tree/v1.1)
 ***
 * Titlebar can be toggled
     * changed some dockings to not show the titlebar
