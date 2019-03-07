@@ -4,6 +4,7 @@
 ***
 * fixed titlebar not showing
 
+***
 ## [v1.1](https://github.com/cobrapitz/LinuxLikeConsole/tree/v1.1)
 ***
 * Titlebar can be toggled
