@@ -119,7 +119,7 @@ Sets the console size.
 Sets the console size.
 ***
 * #### setUserColor [colorName]
-# "aqua", "black", "blue", "fuchsia", "gray", "green", "maroon", "purple", "red", "silver", "teal", "white", "yellow"
+"aqua", "black", "blue", "fuchsia", "gray", "green", "maroon", "purple", "red", "silver", "teal", "white", "yellow"
 Sets the console size.
 ***
 
