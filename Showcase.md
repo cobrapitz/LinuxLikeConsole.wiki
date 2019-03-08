@@ -1,3 +1,16 @@
+## All default designs:
+
+![1](https://github.com/cobrapitz/LinuxLikeConsole/blob/master/showcase/console1.PNG)
+![1](https://github.com/cobrapitz/LinuxLikeConsole/blob/master/showcase/console2.PNG)
+![1](https://github.com/cobrapitz/LinuxLikeConsole/blob/master/showcase/console3.PNG)
+![1](https://github.com/cobrapitz/LinuxLikeConsole/blob/master/showcase/console4.PNG)
+![1](https://github.com/cobrapitz/LinuxLikeConsole/blob/master/showcase/console5.PNG)
+![1](https://github.com/cobrapitz/LinuxLikeConsole/blob/master/showcase/console6.PNG)
+![1](https://github.com/cobrapitz/LinuxLikeConsole/blob/master/showcase/console7.PNG)
+![1](https://github.com/cobrapitz/LinuxLikeConsole/blob/master/showcase/console8.PNG)
+![1](https://github.com/cobrapitz/LinuxLikeConsole/blob/master/showcase/console9.PNG)
+![1](https://github.com/cobrapitz/LinuxLikeConsole/blob/master/showcase/console10.PNG)
+
 ![1](https://i.imgur.com/Ic2gUtE.png)
 
 ![2](https://i.imgur.com/BPCc7PK.png)
