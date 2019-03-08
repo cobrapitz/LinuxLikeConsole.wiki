@@ -9,9 +9,10 @@
 # @param 5: textColor 
 # @param 6: buttonColor
 # @param 7: roundedTitleBar (edged or round)
-testConsole.add_theme("test", Color.black, Color.azure, Color.white, Color.pink, Color.purple, true)
-# testConsole.add_theme(themeName : String, \ 
-#       titleBarColor, backgroundColor, lineEditColor, textColor, buttonColor, roundedTitleBar : bool)
+
+testConsole.add_theme(themeName : String, \ 
+       titleBarColor, backgroundColor, lineEditColor, textColor, buttonColor, roundedTitleBar : bool)
+#testConsole.add_theme("test", Color.black, Color.azure, Color.white, Color.pink, Color.purple, true)
 ```
 ***
 * ### CommandRef.new
@@ -23,8 +24,8 @@ const ConsoleRights = preload("res://console/console_rights.gd")
 # @param 4: arguments amount 
 #   -> (either single decimal, Array or VARIADIC_COMMANDS ([1, 2], would mean 1 or 2 arguments have to be passed on)
 
-var printRef = CommandRef.new(self, "my_print", CommandRef.COMMAND_REF_TYPE.FUNC, 1)
-#var printRef = CommandRef.new(obj, ref : String, type, argsExpected)
+var printRef = CommandRef.new(obj, ref : String, type, argsExpected)
+#var printRef = CommandRef.new(self, "my_print", CommandRef.COMMAND_REF_TYPE.FUNC, 1)
 ```
 ***
 * ### **update_theme**
@@ -41,8 +42,8 @@ console.update_theme(themeName)
 # @param 4: Description
 # @param 5: Needed user priviliges
 
-#var command = Command.new(name : String, cmdRef, args : Array, description : String, callRights)
-var setThemeCommand = Command.new('setTheme', setThemeRef, [], 'Sets the theme.', ConsoleRights.CallRights.USER)
+#var setThemeCommand = Command.new('setTheme', setThemeRef, [], 'Sets the theme.', ConsoleRights.CallRights.USER)
+var command = Command.new(name : String, cmdRef, args : Array, description : String, callRights)
 ```
 ***
 * ### new_line
