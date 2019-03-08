@@ -42,7 +42,7 @@
 
 [helpDefault (v2.0)](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setconsolesize-h-w)
 
-[setUserColor (v2.0)](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setconsolesize-h-w)
+[setUserColor (v2.0)](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setusercolor-colorname)
 ***
 
 
