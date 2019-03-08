@@ -38,9 +38,9 @@
 
 [setConsoleSize (v1.1)](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setconsolesize-h-w)
 
-[showDefaultCommands (v2.0)](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setconsolesize-h-w)
+[showDefaultCommands (v2.0)](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#helpdefault--showdefaultcommands)
 
-[helpDefault (v2.0)](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setconsolesize-h-w)
+[helpDefault (v2.0)](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#helpdefault--showdefaultcommands)
 
 [setUserColor (v2.0)](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setusercolor-colorname)
 ***
