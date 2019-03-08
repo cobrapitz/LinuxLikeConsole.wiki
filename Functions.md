@@ -10,9 +10,12 @@
 # @param 6: buttonColor
 # @param 7: roundedTitleBar (edged or round)
 
-func add_theme(themeName : String, textColor, dockingStation, \
+func add_theme(themeName : String, textColor, \
+			dockingStation, \
 			showTitleBar, roundedTitleBar, titleBarColor, \
-			backgroundColor, showLine, lineEditColor, showButton, buttonColor, \
+			backgroundColor, \
+			showLine, lineEditColor, \
+			showButton, buttonColor, \
 			showTextBackground = false, textBackgroundColor = Color(0.0, 0.0, 0.0, 0.3),\
 			animation = "slide_in_console_2", hideScrollBar = false):
 
@@ -49,8 +52,8 @@ console.update_theme(themeName)
 # @param 4: Description
 # @param 5: Needed user priviliges
 
-#var setThemeCommand = Command.new('setTheme', setThemeRef, [], 'Sets the theme.', ConsoleRights.CallRights.USER)
-var command = Command.new(name : String, cmdRef, args : Array, description : String, callRights)
+#var command = Command.new(name : String, cmdRef, args : Array, description : String, callRights)
+var setThemeCommand = Command.new('setTheme', setThemeRef, [], 'Sets the theme.', ConsoleRights.CallRights.USER)
 ```
 ***
 * ### new_line
