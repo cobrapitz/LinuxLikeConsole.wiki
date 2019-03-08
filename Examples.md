@@ -28,7 +28,16 @@ func my_print(input : Array):
 
 ### 2. How To Add Custom Theme
 ```gdscript
-console.add_theme("test", Color.black, Color.azure, Color.white, Color.pink, Color.purple, true)
+#func add_theme(themeName : String, textColor, dockingStation, \
+#			showTitleBar, roundedTitleBar, titleBarColor, \
+#			backgroundColor, showLine, lineEditColor, showButton, buttonColor, \
+#			showTextBackground = false, textBackgroundColor = Color(0.0, 0.0, 0.0, 0.3),\
+#			animation = "slide_in_console_2", hideScrollBar = false):
+
+testConsole.add_theme("test", Color.black, "custom", true, true, Color.azure,\
+	 					Color.white, false, Color.white, false, Color.white, \
+						false, Color.white,\
+						"slide_in_console_2",false)
 console.update_theme("test")
 ```
 
