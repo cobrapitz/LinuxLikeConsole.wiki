@@ -37,6 +37,12 @@
 [toggleTitlebar (v1.1)](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#toggleTitlebar)
 
 [setConsoleSize (v1.1)](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setconsolesize-h-w)
+
+[showDefaultCommands (v2.0)](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setconsolesize-h-w)
+
+[helpDefault (v2.0)](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setconsolesize-h-w)
+
+[setUserColor (v2.0)](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setconsolesize-h-w)
 ***
 
 
@@ -109,3 +115,11 @@ Toggles the titlebar.
 * #### setConsoleSize [h] [w]
 Sets the console size.
 ***
+* #### helpDefault / showDefaultCommands
+Sets the console size.
+***
+* #### setUserColor [colorName]
+# "aqua", "black", "blue", "fuchsia", "gray", "green", "maroon", "purple", "red", "silver", "teal", "white", "yellow"
+Sets the console size.
+***
+
