@@ -41,8 +41,8 @@ console.update_theme(themeName)
 # @param 4: Description
 # @param 5: Needed user priviliges
 
-var command = Command.new(name : String, cmdRef, args : Array, description : String, callRights)
-
+#var command = Command.new(name : String, cmdRef, args : Array, description : String, callRights)
+var setThemeCommand = Command.new('setTheme', setThemeRef, [], 'Sets the theme.', ConsoleRights.CallRights.USER)
 ```
 ***
 * ### new_line
@@ -58,7 +58,7 @@ Writes to the console without adding a new line.
 # @param 3: sendToConsole, can be turned off, e.g. execute commands without showing them in the console
 # @param 4: flags 
 
-append_message(message : String, clickableMeta = false, sendToConsole = true, flags = 0)
+append_message(message : String, userPrefix = false, messageSignPrefix = false, clickableMeta = false, sendToConsole = true, flags = 0)
 ```
 ***
 * ### send_message (or write_line)
@@ -69,7 +69,7 @@ Writes to the console and appends a new line.
 # @param 3: sendToConsole, can be turned off, e.g. execute commands without showing them in the console
 # @param 4: flags 
 
-send_message(message : String, clickableMeta = false, sendToConsole = true, flags = 0)
+send_message(message : String, userPrefix = false, messageSignPrefix = false, clickableMeta = false, sendToConsole = true, flags = 0)
 ```
 *** 
 * ### append_message_no_event
@@ -80,8 +80,47 @@ Raw text and no commands will be executed.
 # @param 3: sendToConsole, can be turned off, e.g. execute commands without showing them in the console
 # @param 4: flags 
 
-append_message_no_event(message : String, clickableMeta = false, sendToConsole = true, flags = 0)
+append_message_no_event(message : String, userPrefix = false, messageSignPrefix = false, clickableMeta = false, sendToConsole = true, flags = 0)
 ```
+***
+* ### Colors
+```gdscript
+# Colors for text and user 
+#"aqua", "black", "blue", "fuchsia", "gray", "green", "maroon", "purple", "red", "silver", "teal", "white", "yellow"
+
+func _get_color_by_name(colorName : String) -> Color:
+	match (colorName):
+		"aqua":
+			return Color.aqua
+		"black":
+			return Color.black
+		"blue":
+			return Color.blue
+		"fuchsia":
+			return Color.fuchsia
+		"gray":
+			return Color.gray
+		"green":
+			return Color.green
+		"maroon":
+			return Color.maroon
+		"purple":
+			return Color.purple
+		"red":
+			return Color.red
+		"silver":
+			return Color.silver
+		"teal":
+			return Color.teal
+		"white":
+			return Color.white
+		"yellow":
+			return Color.yellow
+		_:
+			print("couldn't find color %s!" % colorName)
+			return Color.pink
+```
+
 ***
 * ### BBCode 
 ```gdscript
@@ -105,6 +144,7 @@ Call / user rights
 ```gdscript
 # The higher the number, the higher the privilegs
 enum CallRights {
+	NONE = 0, # for normal chats, without any commands
 	USER = 1,
 	TESTER = 2,
 	MODERATOR = 3,
@@ -113,11 +153,12 @@ enum CallRights {
 }
 
 const _CallRights = {
-	CallRights.USER : "user",
-	CallRights.TESTER : "tester",
-	CallRights.MODERATOR : "moderator",
-	CallRights.ADMIN : "admin",
-	CallRights.DEV : "dev"
+	CallRights.NONE : ["none", "white"], 
+	CallRights.USER : ["user", "teal"], 
+	CallRights.TESTER : ["tester", "lime"], 
+	CallRights.MODERATOR : ["moderator", "fuchsia"], 
+	CallRights.ADMIN : ["admin", "maroon"], 
+	CallRights.DEV : ["dev", "red"]
 }
 ```
 
