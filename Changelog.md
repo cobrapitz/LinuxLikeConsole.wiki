@@ -1,5 +1,10 @@
 # Changelog
 
+***
+## [v2.0.1](https://github.com/cobrapitz/LinuxLikeConsole/tree/v2.0.1)
+* Fixed help not having newlines
+
+***
 ## [v2.0](https://github.com/cobrapitz/LinuxLikeConsole/tree/v2.0)
 ***
 * Added Textbackground (default: hidden)
