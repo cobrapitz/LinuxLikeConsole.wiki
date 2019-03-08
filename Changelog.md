@@ -1,6 +1,62 @@
 # Changelog
 
-## [v1.1.1 (newest)](https://github.com/cobrapitz/LinuxLikeConsole/tree/v1.1.1)
+## [v2.0](https://github.com/cobrapitz/LinuxLikeConsole/tree/v2.0)
+***
+* Added Textbackground (default: hidden)
+* Added new theme: "text_only" (can be used to define a custom background)
+* Added user right: "NONE" (can't use any (default) command, if you don't want the user to use any command)
+* Added user color
+* Added user message sign
+* Added commandd:
+    * showDefaultCommands / helpDefault (shows all default commands)
+    * toggleTextBackground
+    * setUserColor [color_name] (sets the color of the user name
+* Additional options to define a custom theme
+```gdscript
+func add_theme(themeName : String, textColor, dockingStation, \
+			showTitleBar, roundedTitleBar, titleBarColor, \
+			backgroundColor, showLine, lineEditColor, showButton, buttonColor, \
+			showTextBackground = false, textBackgroundColor = Color(0.0, 0.0, 0.0, 0.3),\
+			animation = "slide_in_console_2", hideScrollBar = false):
+
+# OR
+
+#add this to the _customThemes
+"dark": {
+		"dockingStation" : "custom",
+		"showButton" : false,
+		"showLine" : false,
+		"showTitleBar" : true,
+		"showTextBackground" : false,
+		"titleBarColor" : Color(0, 0, 0, 0.95),
+		"roundedTitleBar" : true,
+		"backgroundColor" : Color(0.06, 0.06, 0.08, 0.88),
+		"lineEditColor" : Color(0.21, 0.21, 0.21, 0.82),
+		"buttonColor" : Color(0.14, 0.14, 0.18, 0.34),
+		"textBackgroundColor" : Color(0.0, 0.0, 0.0, 1.0),
+		"textColor" : "white",
+		"animation" : "slide_in_console_2",
+		"hideScrollBar" : false
+}
+
+```
+* Added colors-change on changing user rights (see below)
+```gdscript
+const _CallRights = {
+	CallRights.NONE : ["none", "white"], 
+	CallRights.USER : ["user", "teal"], 
+	CallRights.TESTER : ["tester", "lime"], 
+	CallRights.MODERATOR : ["moderator", "fuchsia"], 
+	CallRights.ADMIN : ["admin", "maroon"], 
+	CallRights.DEV : ["dev", "red"]
+}
+```
+* removed input map from export variabels (autocomplete, next/previous entered message history)
+ 
+
+***
+
+## [v1.1.1](https://github.com/cobrapitz/LinuxLikeConsole/tree/v1.1.1)
 ***
 * fixed titlebar not showing
 
