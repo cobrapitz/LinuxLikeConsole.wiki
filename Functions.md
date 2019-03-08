@@ -11,13 +11,13 @@
 # @param 7: roundedTitleBar (edged or round)
 
 func add_theme(themeName : String, textColor, \
-			dockingStation, \
-			showTitleBar, roundedTitleBar, titleBarColor, \
-			backgroundColor, \
-			showLine, lineEditColor, \
-			showButton, buttonColor, \
-			showTextBackground = false, textBackgroundColor = Color(0.0, 0.0, 0.0, 0.3),\
-			animation = "slide_in_console_2", hideScrollBar = false):
+		dockingStation, \
+		showTitleBar, roundedTitleBar, titleBarColor, \
+		backgroundColor, \
+		showLine, lineEditColor, \
+		showButton, buttonColor, \
+		showTextBackground = false, textBackgroundColor = Color(0.0, 0.0, 0.0, 0.3),\
+		animation = "slide_in_console_2", hideScrollBar = false):
 
 #testConsole.add_theme("test", Color.black, "custom", true, true, Color.azure,\
 #			Color.white, false, Color.white, false, Color.white, \
