@@ -7,6 +7,7 @@
 * Added user right: "NONE" (can't use any (default) command, if you don't want the user to use any command)
 * Added user color
 * Added user message sign
+* Added option to toggle scrollbar
 * Added commandd:
     * showDefaultCommands / helpDefault (shows all default commands)
     * toggleTextBackground
