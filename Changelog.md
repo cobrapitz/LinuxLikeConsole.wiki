@@ -8,7 +8,7 @@
 * Added user color
 * Added user message sign
 * Added option to toggle scrollbar
-* Added commandd:
+* Added commands:
     * showDefaultCommands / helpDefault (shows all default commands)
     * toggleTextBackground
     * setUserColor [color_name] (sets the color of the user name
