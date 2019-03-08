@@ -97,7 +97,8 @@ append_message_no_event(message : String, userPrefix = false, messageSignPrefix 
 * ### Colors
 ```gdscript
 # Colors for text and user 
-#"aqua", "black", "blue", "fuchsia", "gray", "green", "maroon", "purple", "red", "silver", "teal", "white", "yellow"
+#"aqua", "black", "blue", "fuchsia", "gray", "green", "maroon", 
+# "purple", "red", "silver", "teal", "white", "yellow"
 
 func _get_color_by_name(colorName : String) -> Color:
 	match (colorName):
