@@ -1,4 +1,4 @@
-#### [Current Version](https://github.com/cobrapitz/LinuxLikeConsole/tree/v1.1.1)
+#### [Current Version](https://github.com/cobrapitz/LinuxLikeConsole/tree/v2.0)
 
 ***
 ### [Commands](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands)
