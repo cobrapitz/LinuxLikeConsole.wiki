@@ -10,9 +10,16 @@
 # @param 6: buttonColor
 # @param 7: roundedTitleBar (edged or round)
 
-testConsole.add_theme(themeName : String, \ 
-       titleBarColor, backgroundColor, lineEditColor, textColor, buttonColor, roundedTitleBar : bool)
-#testConsole.add_theme("test", Color.black, Color.azure, Color.white, Color.pink, Color.purple, true)
+func add_theme(themeName : String, textColor, dockingStation, \
+			showTitleBar, roundedTitleBar, titleBarColor, \
+			backgroundColor, showLine, lineEditColor, showButton, buttonColor, \
+			showTextBackground = false, textBackgroundColor = Color(0.0, 0.0, 0.0, 0.3),\
+			animation = "slide_in_console_2", hideScrollBar = false):
+
+#testConsole.add_theme("test", Color.black, "custom", true, true, Color.azure,\
+#			Color.white, false, Color.white, false, Color.white, \
+#			false, Color.white, \
+#			"slide_in_console_2",false)
 ```
 ***
 * ### CommandRef.new
