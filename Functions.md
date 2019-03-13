@@ -6,11 +6,12 @@
 * #### [append_message / write](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#append_message-or-write)
 * #### [send_message / write_line](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#send_message-or-write_line)
 * #### [append_message_no_event](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#append_message_no_event)
+* #### [warn / success / error](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#warn--success--error-1)
 * #### [Colors](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#colors)
 * #### [BBCode](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#bbcode)
 * #### [CallRights](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#callrights)
 
-* #### [warn / success / error](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#warn--success--error-1)
+
 
 ***
 * ### add_theme
@@ -108,6 +109,15 @@ Raw text and no commands will be executed.
 append_message_no_event(message : String, userPrefix = false, messageSignPrefix = false, clickableMeta = false, sendToConsole = true, flags = 0)
 ```
 ***
+* ### warn / success / error
+```gdscript
+console.warn("This is a warning in yellow")
+console.error("This is a error message in red")
+console.success("This is a succes message in green")
+
+# additional: [WARNING], [ERROR] or [SUCCESS] appended in log file
+```
+***
 * ### Colors
 ```gdscript
 # Colors for text and user 
@@ -187,13 +197,5 @@ const _CallRights = {
 	CallRights.DEV : ["dev", "red"]
 }
 ```
-***
-* ### warn / success / error
-```gdscript
-console.warn("This is a warning in yellow")
-console.error("This is a error message in red")
-console.success("This is a succes message in green")
 
-# additional: [WARNING], [ERROR] or [SUCCESS] appended in log file
-```
 
