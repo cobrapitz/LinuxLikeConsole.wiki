@@ -10,7 +10,7 @@
 * #### [BBCode](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#bbcode)
 * #### [CallRights](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#callrights)
 
-* #### [warn / success / error](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions/_edit#warn--success--error-1)
+* #### [warn / success / error](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#warn--success--error-1)
 
 ***
 * ### add_theme
