@@ -4,8 +4,14 @@
 ***
 ## [v2.1](https://github.com/cobrapitz/LinuxLikeConsole/tree/v2.1)
 * Fixed "global" (autoload) usage
-* added logging, happens after certain amount of time (editable, default: 300 sec) (also saves logs when exiting)
-* added the option to log the message (default: true)
+* Added logging, happens after certain amount of time (editable, default: 300 sec) (also saves logs when exiting)
+* Added additional logging functions: warn, success, error; these display the message in different colors and mark them in the log file ([SUCCESS], [WARNING], [ERROR])
+```gdscript
+console.warn("This is a warning in yellow")
+console.error("This is a error message in red")
+console.success("This is a succes message in green")
+```
+* Added the option to log the message (default: true)
 
 ```gdscript
 write_line("my message", addToLog = true, ... ) # also aplies to all other methods that can send messages
