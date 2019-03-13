@@ -1,5 +1,16 @@
 # Changelog
 
+
+***
+## [v2.1](https://github.com/cobrapitz/LinuxLikeConsole/tree/v2.1)
+* Fixed "global" (autoload) usage
+* added logging, happens after certain amount of time (editable, default: 300 sec) (also saves logs when exiting)
+* added the option to log the message (default: true)
+
+```gdscript
+write_line("my message", addToLog = true, ... ) # also aplies to all other methods that can send messages
+```
+
 ***
 ## [v2.0.1](https://github.com/cobrapitz/LinuxLikeConsole/tree/v2.0.1)
 * Fixed help not having newlines
