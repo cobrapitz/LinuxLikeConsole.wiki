@@ -1,6 +1,7 @@
 ### [1. How To Add Custom Command](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Examples#1-how-to-add-custom-command-1) 
 ### [2. How To Add Custom Theme](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Examples#2-how-to-add-custom-theme) 
 ### [3. How To Write To The Console](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Examples#3-how-to-write-to-the-console-1) 
+### [4. Different Default Styles Of Messages](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Examples#3-how-to-write-to-the-console-1) 
 ***
 
 ### 1. How To Add Custom Command
@@ -58,3 +59,16 @@ console.write_line("test")
 console.write("test")
 console.new_line()
 ```
+
+***
+
+### 4. Different Default Styles Of Messages
+```gdscript
+
+console.warn("This is a warning in yellow")
+console.error("This is a error message in red")
+console.success("This is a succes message in green")
+
+# additional: [WARNING], [ERROR] or [SUCCESS] appended in log file
+```
+
