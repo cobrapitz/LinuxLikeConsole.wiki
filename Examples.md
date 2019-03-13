@@ -1,7 +1,7 @@
 ### [1. How To Add Custom Command](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Examples#1-how-to-add-custom-command-1) 
 ### [2. How To Add Custom Theme](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Examples#2-how-to-add-custom-theme) 
 ### [3. How To Write To The Console](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Examples#3-how-to-write-to-the-console-1) 
-### [4. Different Default Styles Of Messages](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Examples#3-how-to-write-to-the-console-1) 
+### [4. Different Default Styles Of Messages](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Examples#4-different-default-styles-of-messages-1) 
 ***
 
 ### 1. How To Add Custom Command
