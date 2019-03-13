@@ -110,6 +110,7 @@ append_message_no_event(message : String, userPrefix = false, messageSignPrefix 
 ```
 ***
 * ### warn / success / error
+Appends new line.
 ```gdscript
 console.warn("This is a warning in yellow")
 console.error("This is a error message in red")
