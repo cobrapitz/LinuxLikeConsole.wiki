@@ -1,3 +1,17 @@
+* #### [add_theme](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#add_theme)
+* #### [CommandRef.new](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#commandrefnew)
+* #### [update_theme](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#update_theme)
+* #### [Command.new](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#commandnew)
+* #### [new_line](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#new_line)
+* #### [append_message / write](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#append_message-or-write)
+* #### [send_message / write_line](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#send_message-or-write_line)
+* #### [append_message_no_event](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#append_message_no_event)
+* #### [Colors](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#colors)
+* #### [BBCode](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#bbcode)
+* #### [CallRights](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#callrights)
+
+* #### [warn / success / error](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions/_edit#warn--success--error-1)
+
 ***
 * ### add_theme
 
@@ -172,5 +186,14 @@ const _CallRights = {
 	CallRights.ADMIN : ["admin", "maroon"], 
 	CallRights.DEV : ["dev", "red"]
 }
+```
+***
+* ### warn / success / error
+```gdscript
+console.warn("This is a warning in yellow")
+console.error("This is a error message in red")
+console.success("This is a succes message in green")
+
+# additional: [WARNING], [ERROR] or [SUCCESS] appended in log file
 ```
 
