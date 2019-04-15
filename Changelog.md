@@ -1,5 +1,11 @@
 # Changelog
 
+***
+## [v2.1.1](https://github.com/cobrapitz/LinuxLikeConsole/tree/v2.1.1)
+* Moved the update functions for export variables to the end of the 'console.gd' file.
+* Warn/Success/Error... will no longer be added to the message history. (can be accessed by using arrow up/down) 
+* Fixed "~List: Condition ' _first != __null ' is true.", which appeared when exiting the application.
+* Fixed typo 'fikle'. (file)
 
 ***
 ## [v2.1](https://github.com/cobrapitz/LinuxLikeConsole/tree/v2.1)
