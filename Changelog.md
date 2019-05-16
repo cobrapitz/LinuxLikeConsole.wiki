@@ -3,6 +3,7 @@
 ## [v2.1.2](https://github.com/cobrapitz/LinuxLikeConsole/tree/v2.1.2)
 * Added Scene 'DebugConsole.tscn' in order avoid naming collision, when addressing the console globally.
 * Also added CanvasLayer (+ script) on top to simplify the usage and see available methods.
+* [Fixed Text disappear](https://github.com/cobrapitz/LinuxLikeConsole/issues/1)
 
 ***
 ## [v2.1.1](https://github.com/cobrapitz/LinuxLikeConsole/tree/v2.1.1)
