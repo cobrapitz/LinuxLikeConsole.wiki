@@ -12,10 +12,6 @@
 
 [clear](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#clear)
 
-[++](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#-h-w)
-
-[--](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#---h-w)
-
 [setCommandSign](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setCommandSign)
 
 [toggleShowEditLine](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#toggleShowEditLine)
@@ -64,14 +60,6 @@ Closes the console.
 * #### clear
 Clears the console.
 ***
-* #### ++ [h] [w]
-Doubles the size of the window.
-possible arguments: 'w' (width) or 'h' (height) or both or none (default 'w')
-***
-* #### -- [h] [w]
-Halves the size of the window.
-possible arguments: 'w' (width) or 'h' (height) or both or none (default 'w')
-***
 * #### setCommandSign
 Sets new command sign. (default: '/')
 ***
@@ -116,10 +104,8 @@ Toggles the titlebar.
 Sets the console size.
 ***
 * #### helpDefault / showDefaultCommands
-Sets the console size.
+Shows the default commands.
 ***
-* #### setUserColor [colorName]
-"aqua", "black", "blue", "fuchsia", "gray", "green", "maroon", "purple", "red", "silver", "teal", "white", "yellow"
-Sets the console size.
+* #### setUserColor [color code #rrggbb]
 ***
 
