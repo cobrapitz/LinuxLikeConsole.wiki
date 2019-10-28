@@ -22,7 +22,7 @@ func my_variant_print(args : Array):
     for msg in args:
         print("This is my first message: %s" % msg) 
 
-# 3-arguments version (called with: /printVariant print this please !!!)
+# 3-arguments version (called with: /printVariant print this please)
 func my_three_print(arg1, arg2, arg3):
     print("your args: %s %s %s" % [arg1, arg2, arg3]) 
 
