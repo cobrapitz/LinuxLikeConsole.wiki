@@ -70,8 +70,8 @@ enum Type {
 }
 ```
 ***
-* ### addCommand
-Raw text and no commands will be executed.
+* ### add_command
+Adds a command.
 ```gdscript
 # @param 1: command
 
