@@ -27,11 +27,13 @@ func my_print(input : Array):
 ### 2. How To Write To The Console
 ```gdscript
 
-console.write_channel("Debug"debug text", 
+console.write_channel("DebugChannel", "This is debug text(indented)", ConsoleFlags.Type.INDENT)
+# or
+console.write_line_channel(...)
 
-console.write_line("test")
-
-console.write("test")
+console.write("test", flags)
+# or
+console.write_line(...)
 ```
 
 ***
@@ -46,3 +48,6 @@ console.success("This is a succes message in green")
 # additional: [WARNING], [ERROR] or [SUCCESS] appended in log file
 ```
 
+***
+
+### 4. How to interact with channels
