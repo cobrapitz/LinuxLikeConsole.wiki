@@ -1,5 +1,52 @@
 # Changelog
 ***
+## [v3.0](https://github.com/cobrapitz/LinuxLikeConsole/tree/v3.0)
+* Rewrote almost everything (but still the bloated 1k lines file)
+* Added a way to add flags (see ConsoleFlags.Type)
+```gdscript
+# examples:
+console.write("i am indented", ConsoleFlags.Type.INDENT) # indents the line
+console.write_line("i have a time stamp", ConsoleFlags.Type.SHOW_TIME) # indents the line
+console.write_channel("written by user", ConsoleFlags.Type.USER_PREFIX) # indents the line
+console.write_line_channel("/haha this is not handled as command", ConsoleFlags.Type.NO_COMMANDS) # indents the line
+# and more like
+```
+* Channels:
+ * Added channels, can be written to with ('All'-channel contains ALL text you write to any channel):
+```gdscript
+DebugConsole.write_channel(<channel_name>, <text>, flags) # channel "All" is default channel
+DebugConsole.write_line_channel(<channel_name>, <text>, flags)
+```
+  * Creating Channel by adding an Name to the "channelNames" Array in the editor -> properties of the console node.
+  * Editing Channels
+```gdscript
+add_channel(<channel_name>) 
+get_channel(<channel_name>) # or null if not existing
+get_channels()
+remove_channel(<channel_name>)
+write(<text>, <flags>) # writes default to the 'All'-channel
+write_line(<text>, <flags>) # writes default to the 'All'-channel
+write_channel(<channel_name>, <text>, <flags>) # creates Channels automatically if not added already
+write_line_channel(<channel_name>, <text>, <flags>) # creates Channels automatically if not added already
+get_channel_text(<channel_name>)
+
+# additional:
+# error/success/warn can have an second argument channel 
+# (@param1: message, @param2: channelName = default is 'All')
+```
+* Added commands:
+```
+/tree : Shows the !whole! tree beginning by current node. (Colors for Control/Spatial/Node2D/Other)
+/cd : Change dir to child node (starting from root node: 
+/set : Like the set method that every node has, let's u edit the value (only float/int/string supported)
+/get : Get method of nodes, prints value of node variable or null if it doesn't exist.
+/has : True if the node has the variable 
+/pwd : Shows current directory path. (= node.get_path())
+/ls : Shows children.
+/addChild : Loads and adds a scene to the current node or given node.
+```
+
+***
 ## [v2.1.2](https://github.com/cobrapitz/LinuxLikeConsole/tree/v2.1.2)
 * Added Scene 'DebugConsole.tscn' in order avoid naming collision, when addressing the console globally.
 * Also added CanvasLayer (+ script) on top to simplify the usage and see available methods.
