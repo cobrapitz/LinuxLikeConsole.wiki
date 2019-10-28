@@ -38,7 +38,7 @@
 
 [helpDefault (v2.0)](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#helpdefault--showdefaultcommands)
 
-[setUserColor (v2.0)](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setusercolor-colorname)
+[setUserColor (v2.0)](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setusercolor-color-code-rrggbb)
 ***
 
 
