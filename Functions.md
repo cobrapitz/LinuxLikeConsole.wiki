@@ -1,6 +1,6 @@
 * #### [CommandRef](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#commandref-1)
 * #### [ConsoleCommand](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#consolecommand-1)
-* #### [ConsoleFlags](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#consoleflags)
+* #### [ConsoleFlags](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#consoleflags-1)
 * #### [add_command](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#add_command-1)
 * #### [CallRights](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#callrights-for-commands)
 * #### [write](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#write-1)
