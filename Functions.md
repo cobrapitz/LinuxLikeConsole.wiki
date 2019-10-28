@@ -1,15 +1,17 @@
-* #### [CommandRef](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#commandrefnew)
-* #### [ConsoleCommand](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#commandnew)
-* #### [write](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#write)
-* #### [write_line](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#write_line)
-* #### [write_channel](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#write)
-* #### [write_line_channel](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#write_line)
+* #### [CommandRef](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#commandref)
+* #### [ConsoleCommand](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#consolecommand)
+* #### [ConsoleFlags](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#consoleflags)
+* #### [add_command](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#add_command)
+* #### [CallRights](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#callrights-for-commands)
+* #### [write](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#write-1)
+* #### [write_line](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#write_line-1)
+* #### [write_channel](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#write_channel-1)
+* #### [write_line_channel](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#write_line_channel-1)
 * #### [warn / success / error](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#warn--success--error-1)
-* #### [Colors](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#colors)
-* #### [BBCode](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#bbcode)
-* #### [CallRights](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#callrights)
-
-
+* #### [get_channel](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#get_channel)
+* #### [get_channel](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#get_channel)
+* #### [add_channel](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#add_channel)
+* #### [remove_channel](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#remove_channel)
 
 ***
 * ### CommandRef
@@ -27,7 +29,7 @@ var printRef = CommandRef.new(obj, ref : String, type, argsExpected)
 #var printRef = CommandRef.new(self, "my_print", CommandRef.COMMAND_REF_TYPE.FUNC, 1)
 ```
 ***
-* ### New ConsoleCommand
+* ### ConsoleCommand
 ```gdscript
 # @param 1: Command name
 # @param 2: Reference to the CommandRef.new(...) 
