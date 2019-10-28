@@ -76,6 +76,11 @@ Adds a command.
 # @param 1: command
 
 add_command(command : ConsoleCommand)
+
+# example:
+var manRef = CommandRef.new(self, "man", 1) # requires 1 argument, 
+var manCommand = ConsoleCommand.new('man', manRef, 'shows command description.')
+console.add_command(manCommand)
 ```
 
 ***
