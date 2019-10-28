@@ -38,7 +38,23 @@
 
 [helpDefault (v2.0)](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#helpdefault--showdefaultcommands)
 
-[setUserColor (v2.0)](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setusercolor-color-code-rrggbb)
+[setUserColor (v3.0)](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#setusercolor-color-code-rrggbb)
+
+[tree (v3.0)](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#tree)
+
+[cd (v3.0)](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#cd)
+
+[set (v3.0)](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#set)
+
+[get (v3.0)](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#get)
+
+[has (v3.0)](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#has)
+
+[pwd (v3.0)](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#pwd)
+
+[ls (v3.0)](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#ls)
+
+[addChild (v3.0)](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Commands#addChild)
 ***
 
 
@@ -108,4 +124,35 @@ Shows the default commands.
 ***
 * #### setUserColor [color code #rrggbb]
 ***
-
+***
+* #### ls
+Shows children.
+***
+***
+* #### cd
+Change current node.
+***
+***
+* #### pwd
+Shows current directory path. (= node.get_path())
+***
+***
+* #### tree
+Shows the !whole! tree beginning by current node. (Colors for Control/Spatial/Node2D/Other)
+***
+***
+* #### addChild
+Loads and adds a scene to the current node or given node.
+***
+***
+* #### get
+Get method of nodes, prints value of node variable or null if it doesn't exist.
+***
+***
+* #### set
+Like the set method that every node has, let's u edit the value (only float/int/string supported).
+***
+***
+* #### has
+True if the node has the variable.
+***
