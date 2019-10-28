@@ -13,13 +13,23 @@
 onready var console = $Console
 
 func _ready():
-    var printRef = CommandRef.new(self, "my_print", 1)
-    var printCommand = Command.new('test', printRef, 'Custom print.')
-    console.add_command(printCommand)
+    var printVariantRef = CommandRef.new(self, "my_variant_print", CommandRef.VARIANT)
+    var printVariantCommand = Command.new('printVariant', printVariantRef, 'Custom print.')
+    console.add_command(printVariantCommand )
 
-    
-func my_print(input : Array):
-    print("This is my first message: %s" % input[0]) 
+    var printThreeRef = CommandRef.new(self, "my_three_print", 3)
+    var printThreeCommand = Command.new('printThree', printThreeRef , 'Custom print.')
+    console.add_command(printThreeCommand )
+
+# VARIANT version (called with: /printVariant print this please !!!)
+func my_variant_print(args : Array):
+    for msg in args:
+        print("This is my first message: %s" % msg) 
+
+# 3-arguments version (called with: /printVariant print this please !!!)
+func my_three_print(arg1, arg2, arg3):
+    print("your args: %s %s %s" % [arg1, arg2, arg3]) 
+
 ```
 
 ***
