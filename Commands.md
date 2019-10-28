@@ -125,34 +125,34 @@ Shows the default commands.
 * #### setUserColor [color code #rrggbb]
 ***
 ***
-* #### ls
-Shows children.
+* #### tree
+Shows the !whole! tree beginning by current node. (Colors for Control/Spatial/Node2D/Other)
 ***
 ***
 * #### cd
 Change current node.
 ***
 ***
-* #### pwd
-Shows current directory path. (= node.get_path())
-***
-***
-* #### tree
-Shows the !whole! tree beginning by current node. (Colors for Control/Spatial/Node2D/Other)
-***
-***
-* #### addChild
-Loads and adds a scene to the current node or given node.
+* #### set
+Like the set method that every node has, let's u edit the value (only float/int/string supported).
 ***
 ***
 * #### get
 Get method of nodes, prints value of node variable or null if it doesn't exist.
 ***
 ***
-* #### set
-Like the set method that every node has, let's u edit the value (only float/int/string supported).
-***
-***
 * #### has
 True if the node has the variable.
+***
+***
+* #### pwd
+Shows current directory path. (= node.get_path())
+***
+***
+* #### ls
+Shows children.
+***
+***
+* #### addChild
+Loads and adds a scene to the current node or given node.
 ***
