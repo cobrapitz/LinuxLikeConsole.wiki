@@ -2,6 +2,8 @@
 * #### [ConsoleCommand](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#commandnew)
 * #### [write](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#write)
 * #### [write_line](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#write_line)
+* #### [write_channel](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#write)
+* #### [write_line_channel](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#write_line)
 * #### [warn / success / error](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#warn--success--error-1)
 * #### [Colors](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#colors)
 * #### [BBCode](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#bbcode)
@@ -39,38 +41,6 @@ var command = Command.new(name : String, cmdRef, args : Array, description : Str
 ConsoleCommand.new('setUserName', setThemeRef, 'Sets the theme.', [], ConsoleRights.CallRights.USER)
 ```
 ***
-* ### write_line
-Raw text and no commands will be executed.
-```gdscript
-# @param 1: message
-# @param 2 (default = NONE): flags
-# @param 3 (default = "All"): channelName
-
-write_line(message : String, flags=ConsoleFlags.Type.NONE, channelName="All")
-```
-***
-* ### write
-Raw text and no commands will be executed.
-```gdscript
-# @param 1: message
-# @param 2 (default = NONE): flags
-# @param 3 (default = "All"): channelName
-
-write(message : String, flags=ConsoleFlags.Type.NONE, channelName="All")
-```
-***
-* ### warn / success / error
-Calls:
--> e.g. write_line([color=yellow]%s[/color] % your_message, flags = 0, channelName="All")
-```gdscript
-# no need to specify if you want the message to show in the all channel
-console.warn("This is a warning in yellow", channelName="All")
-console.error("This is a error message in red", channelName="All")
-console.success("This is a succes message in green", channelName="All")
-
-# additional: [WARNING], [ERROR] or [SUCCESS] will be appended in log file
-```
-***
 * ### ConsoleFlags
 ```gdscript
 # called with
@@ -98,6 +68,15 @@ enum Type {
 }
 ```
 ***
+* ### addCommand
+Raw text and no commands will be executed.
+```gdscript
+# @param 1: command
+
+add_command(command : ConsoleCommand)
+```
+
+***
 * ### CallRights for commands
 Call / user rights
 ```gdscript
@@ -116,6 +95,89 @@ enum Type{
 	DEV = 16,
 }
 
+```
+***
+* ### write
+Writes text.
+```gdscript
+# @param 1: message
+# @param 2: flags (default: NONE)
+
+write(message : String, flags=ConsoleFlags.Type.NONE)
+```
+***
+* ### write_line
+Writes text and appends a newline.
+```gdscript
+# @param 1: message
+# @param 2: flags (default: NONE)
+
+write_line(message : String, flags=ConsoleFlags.Type.NONE)
+```
+***
+* ### write_channel
+Writes text to the sepcified channel.
+```gdscript
+# @param 1: channelName
+# @param 2: message
+# @param 3: flags (default: NONE)
+
+write_channel(channelName : String, message : String, flags=ConsoleFlags.Type.NONE)
+```
+***
+* ### write_line_channel
+Raw text and no commands will be executed.
+```gdscript
+# @param 1: channelName
+# @param 2: message
+# @param 3: flags (default: NONE)
+
+write_line_channel(channelName : String, message : String, flags=ConsoleFlags.Type.NONE)
+```
+***
+* ### warn / success / error
+Calls:
+-> e.g. write_line([color=yellow]%s[/color] % your_message, flags = 0)
+```gdscript
+# no need to specify if you want the message to show in the all channel
+console.warn("This is a warning in yellow", channelName="All")
+console.error("This is a error message in red", channelName="All")
+console.success("This is a succes message in green", channelName="All")
+
+# additional: [WARNING], [ERROR] or [SUCCESS] will be appended in log file
+```
+***
+* ### get_channel
+Raw text and no commands will be executed.
+```gdscript
+# @param 1: channelName 
+
+get_channel(channelName : String)
+```
+***
+
+* ### get_channels
+Returns all channels.
+```gdscript
+get_channels()
+```
+***
+
+* ### add_channel
+Adds a channel.
+```gdscript
+# @param 1: channelName 
+
+add_channel(channelName : String)
+```
+***
+
+* ### remove_channel
+Removes channel by name.
+```gdscript
+# @param 1: channelName 
+
+remove_channel(channelName : String)
 ```
 
 
