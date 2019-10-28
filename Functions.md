@@ -1,11 +1,7 @@
-* #### [add_theme](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#add_theme)
-* #### [CommandRef.new](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#commandrefnew)
-* #### [update_theme](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#update_theme)
-* #### [Command.new](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#commandnew)
-* #### [new_line](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#new_line)
-* #### [append_message / write](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#append_message-or-write)
-* #### [send_message / write_line](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#send_message-or-write_line)
-* #### [append_message_no_event](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#append_message_no_event)
+* #### [CommandRef](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#commandrefnew)
+* #### [ConsoleCommand](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#commandnew)
+* #### [write](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#write)
+* #### [write_line](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#write_line)
 * #### [warn / success / error](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#warn--success--error-1)
 * #### [Colors](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#colors)
 * #### [BBCode](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#bbcode)
@@ -14,189 +10,112 @@
 
 
 ***
-* ### add_theme
-
-```gdscript
-# @param 1: themeName 
-# @param 2: titleBarColor
-# @param 3: backgroundColor 
-# @param 4: lineEditColor
-# @param 5: textColor 
-# @param 6: buttonColor
-# @param 7: roundedTitleBar (edged or round)
-
-func add_theme(themeName : String, textColor, \
-		dockingStation, \
-		showTitleBar, roundedTitleBar, titleBarColor, \
-		backgroundColor, \
-		showLine, lineEditColor, \
-		showButton, buttonColor, \
-		showTextBackground = false, textBackgroundColor = Color(0.0, 0.0, 0.0, 0.3),\
-		animation = "slide_in_console_2", hideScrollBar = false):
-
-#testConsole.add_theme("test", Color.black, "custom", true, true, Color.azure,\
-#			Color.white, false, Color.white, false, Color.white, \
-#			false, Color.white, \
-#			"slide_in_console_2",false)
-```
-***
-* ### CommandRef.new
+* ### CommandRef
 ```gdscript
 const ConsoleRights = preload("res://console/console_rights.gd")
 # @param 1: reference to the 'function' owner
 # @param 2: function name (reference) 
 # @param 3: what kind of reference
 # @param 4: arguments amount 
-#   -> (either single decimal, Array or VARIADIC_COMMANDS ([1, 2], would mean 1 or 2 arguments have to be passed on)
+#   -> (either single decimal/String(word)/float, Array or VARIANT([1, 2], would mean 1 or 2 arguments have to be passed on)
+# When CommandRef.VARIANT is used, the argument will be passed by Array
+# That means your Refered func 
 
 var printRef = CommandRef.new(obj, ref : String, type, argsExpected)
 #var printRef = CommandRef.new(self, "my_print", CommandRef.COMMAND_REF_TYPE.FUNC, 1)
 ```
 ***
-* ### **update_theme**
+* ### New ConsoleCommand
 ```gdscript
-# @param 1: name of the theme
-console.update_theme(themeName)
-```
-***
-* ### Command.new
-```gdscript
-# @param 1: Name of the function (in the console)
+# @param 1: Command name
 # @param 2: Reference to the CommandRef.new(...) 
-# @param 3: Default arguments 
-# @param 4: Description
-# @param 5: Needed user priviliges
+# @param 3: Description (shown e.g. when /man <command> is used)
+# @param 4: Default arguments (used if no args used
+# @param 5: Needed user priviliges to call this command
 
-#var command = Command.new(name : String, cmdRef, args : Array, description : String, callRights)
-var setThemeCommand = Command.new('setTheme', setThemeRef, [], 'Sets the theme.', ConsoleRights.CallRights.USER)
+var command = Command.new(name : String, cmdRef, args : Array, description : String, callRights)
+
+# example (setThemeRef is from type: CommandRef)
+ConsoleCommand.new('setUserName', setThemeRef, 'Sets the theme.', [], ConsoleRights.CallRights.USER)
 ```
 ***
-* ### new_line
-```gdscript
-console.new_line()
-```
-***
-* ### append_message (or write)
-Writes to the console without adding a new line.
-```gdscript
-# @param 1: message
-# @param 2: clickableMeta, makes the entered text clickable and it will show up in the console line
-# @param 3: sendToConsole, can be turned off, e.g. execute commands without showing them in the console
-# @param 4: flags 
-
-append_message(message : String, userPrefix = false, messageSignPrefix = false, clickableMeta = false, sendToConsole = true, flags = 0)
-```
-***
-* ### send_message (or write_line)
-Writes to the console and appends a new line.
-```gdscript
-# @param 1: message
-# @param 2: clickableMeta, makes the entered text clickable and it will show up in the console line
-# @param 3: sendToConsole, can be turned off, e.g. execute commands without showing them in the console
-# @param 4: flags 
-
-send_message(message : String, userPrefix = false, messageSignPrefix = false, clickableMeta = false, sendToConsole = true, flags = 0)
-```
-*** 
-* ### append_message_no_event
+* ### write_line
 Raw text and no commands will be executed.
 ```gdscript
 # @param 1: message
-# @param 2: clickableMeta, makes the entered text clickable and it will show up in the console line
-# @param 3: sendToConsole, can be turned off, e.g. execute commands without showing them in the console
-# @param 4: flags 
+# @param 2 (default = NONE): flags
+# @param 3 (default = "All"): channelName
 
-append_message_no_event(message : String, userPrefix = false, messageSignPrefix = false, clickableMeta = false, sendToConsole = true, flags = 0)
+write_line(message : String, flags=ConsoleFlags.Type.NONE, channelName="All")
+```
+***
+* ### write
+Raw text and no commands will be executed.
+```gdscript
+# @param 1: message
+# @param 2 (default = NONE): flags
+# @param 3 (default = "All"): channelName
+
+write(message : String, flags=ConsoleFlags.Type.NONE, channelName="All")
 ```
 ***
 * ### warn / success / error
-Appends new line.
+Calls:
+-> e.g. write_line([color=yellow]%s[/color] % your_message, flags = 0, channelName="All")
 ```gdscript
-console.warn("This is a warning in yellow")
-console.error("This is a error message in red")
-console.success("This is a succes message in green")
+# no need to specify if you want the message to show in the all channel
+console.warn("This is a warning in yellow", channelName="All")
+console.error("This is a error message in red", channelName="All")
+console.success("This is a succes message in green", channelName="All")
 
-# additional: [WARNING], [ERROR] or [SUCCESS] appended in log file
+# additional: [WARNING], [ERROR] or [SUCCESS] will be appended in log file
 ```
 ***
-* ### Colors
+* ### ConsoleFlags
 ```gdscript
-# Colors for text and user 
-#"aqua", "black", "blue", "fuchsia", "gray", "green", "maroon", 
-# "purple", "red", "silver", "teal", "white", "yellow"
+# called with
+ConsoleFlags.Type.INDENT # example
 
-func _get_color_by_name(colorName : String) -> Color:
-	match (colorName):
-		"aqua":
-			return Color.aqua
-		"black":
-			return Color.black
-		"blue":
-			return Color.blue
-		"fuchsia":
-			return Color.fuchsia
-		"gray":
-			return Color.gray
-		"green":
-			return Color.green
-		"maroon":
-			return Color.maroon
-		"purple":
-			return Color.purple
-		"red":
-			return Color.red
-		"silver":
-			return Color.silver
-		"teal":
-			return Color.teal
-		"white":
-			return Color.white
-		"yellow":
-			return Color.yellow
-		_:
-			print("couldn't find color %s!" % colorName)
-			return Color.pink
-```
+class_name ConsoleFlags
 
-***
-* ### BBCode 
-```gdscript
-#in "res://console/console.gd"
-
-enum BBCode {
-	BOLD = 1,
-	ITALICS = 2,
-	UNDERLINE = 4,
-	CODE = 8,
-	CENTER = 16,
-	RIGHT = 32,
-	FILL = 64,
-	INDENT = 128,
-	URL = 256
+enum Type {
+	NONE = 0,
+	USER_PREFIX = 1,
+	CLICKABLE = 2048,
+	NO_DRAW = 4, # won't be drawn on console text
+	BOLD = 8,
+	ITALICS = 16,
+	UNDERLINE = 32,
+	CODE = 64,
+	CENTER = 128,
+	RIGHT = 256,
+	FILL = 512,
+	INDENT = 1024,
+	URL = 2048,
+	NO_COMMANDS = 4096,
+	TRACK_MESSAGE = 8192, # append to the message stack that can be scrolled through with ui_up/ui_down 
+	SHOW_TIME = 16384,
 }
 ```
 ***
-* ### CallRights
+* ### CallRights for commands
 Call / user rights
 ```gdscript
+# You can get the value by
+ConsoleUserRight.Type.USER or DEV or ...
+
+class_name ConsoleUserRight
+
 # The higher the number, the higher the privilegs
-enum CallRights {
-	NONE = 0, # for normal chats, without any commands
-	USER = 1,
+enum Type{
+	NONE = 0, # no (default) commands
+	USER = 1, # default command-call-right if not otherwise specified
 	TESTER = 2,
-	MODERATOR = 3,
-	ADMIN = 4,
-	DEV = 65535
+	MODERATOR = 4,
+	ADMIN = 8,
+	DEV = 16,
 }
 
-const _CallRights = {
-	CallRights.NONE : ["none", "white"], 
-	CallRights.USER : ["user", "teal"], 
-	CallRights.TESTER : ["tester", "lime"], 
-	CallRights.MODERATOR : ["moderator", "fuchsia"], 
-	CallRights.ADMIN : ["admin", "maroon"], 
-	CallRights.DEV : ["dev", "red"]
-}
 ```
 
 
