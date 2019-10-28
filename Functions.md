@@ -25,8 +25,8 @@ const ConsoleRights = preload("res://console/console_rights.gd")
 # When CommandRef.VARIANT is used, the argument will be passed by Array
 # That means your Refered func 
 
-var printRef = CommandRef.new(obj, ref : String, type, argsExpected)
-#var printRef = CommandRef.new(self, "my_print", CommandRef.COMMAND_REF_TYPE.FUNC, 1)
+CommandRef.new(obj, ref : String, type, argsExpected)
+#var printRef = CommandRef.new(self, "my_print", CommandRef.VARIANT)
 ```
 ***
 * ### ConsoleCommand
@@ -139,7 +139,7 @@ write_line_channel(channelName : String, message : String, flags=ConsoleFlags.Ty
 ***
 * ### warn / success / error
 Calls:
--> e.g. write_line([color=yellow]%s[/color] % your_message, flags = 0)
+-> e.g. write_line("[color=yellow]%s[/color]" % your_message, flags = 0)
 ```gdscript
 # no need to specify if you want the message to show in the all channel
 console.warn("This is a warning in yellow", channelName="All")
