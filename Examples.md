@@ -6,10 +6,6 @@
 ### 1. How To Add Custom Command
 
 ```gdscript
-
-# called with /test HELLO
-# which then prints: "This is my first message: HELLO"
-
 onready var console = $Console
 
 func _ready():
