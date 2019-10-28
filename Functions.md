@@ -8,10 +8,10 @@
 * #### [write_channel](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#write_channel-1)
 * #### [write_line_channel](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#write_line_channel-1)
 * #### [warn / success / error](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#warn--success--error-1)
+* #### [get_channel](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#get_channel-2)
 * #### [get_channel](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#get_channel)
-* #### [get_channel](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#get_channel)
-* #### [add_channel](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#add_channel)
-* #### [remove_channel](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#remove_channel)
+* #### [add_channel](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#add_channel-1)
+* #### [remove_channel](https://github.com/cobrapitz/LinuxLikeConsole/wiki/Functions#remove_channel-1)
 
 ***
 * ### CommandRef
