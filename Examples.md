@@ -10,11 +10,11 @@ onready var console = $Console
 
 func _ready():
     var printVariantRef = CommandRef.new(self, "my_variant_print", CommandRef.VARIANT)
-    var printVariantCommand = Command.new('printVariant', printVariantRef, 'Custom print.')
+    var printVariantCommand = ConsoleCommand.new('printVariant', printVariantRef, 'Custom print.')
     console.add_command(printVariantCommand )
 
     var printThreeRef = CommandRef.new(self, "my_three_print", 3)
-    var printThreeCommand = Command.new('printThree', printThreeRef , 'Custom print.')
+    var printThreeCommand = ConsoleCommand.new('printThree', printThreeRef , 'Custom print.')
     console.add_command(printThreeCommand )
 
 # VARIANT version (called with: /printVariant print this please !!!)
